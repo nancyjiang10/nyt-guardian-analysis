@@ -84,8 +84,7 @@ News only      Guardian       7911           118           242
 News + opinion Guardian       8946           135           303   
                NYT            7446            54           102   
 
-                         antisem_per_1000  islamo_per_1000  
-version        outlet                                       
+antisem_per_1000  islamo_per_1000version        outlet                                       
 News only      Guardian              14.9             30.6  
                NYT                    7.8             12.6  
 News + opinion Guardian              15.1             33.9  
@@ -93,10 +92,8 @@ News + opinion Guardian              15.1             33.9
 
 It was interesting to see the New York Times’ coverage of antisemitism fall after including opinion but I believe that this demonstrates the limit of a headline only test. After looking at a pivot table of all the opinion headlines for both outlets, I determined that scanning for these specific terms would not help nail down what kind of coverage is being conducted in opinion pieces, thus I excluded the opinion analysis from the story.
 
-Outputs
 The notebooks output this spreadsheet which contains charts of my headline analysis for The New York Times and The Guardian coverage since October 7, 2023.
 
-Running the analysis yourself
 You can run the analysis yourself. To do so, you'll need the following installed on your computer:
 Pandas
 Requests
